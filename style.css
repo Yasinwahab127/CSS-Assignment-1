@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.img{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    margin-top: 10px;
+}
+
+h5{
+    text-align: center;
+    margin-top: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+h6{
+    text-align: center;
+    color: rgb(60, 55, 45);
+    margin-top: 20px;
+}
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-wrap: inherit;
+    width: 700px;
+    margin-top: 20px;
+}
+.second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-wrap: inherit;
+    width: 700px;
+}
+.third{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-wrap: inherit;
+    width: 700px;
+}
